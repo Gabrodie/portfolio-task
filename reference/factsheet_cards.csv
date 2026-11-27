@@ -1,0 +1,21 @@
+ticker,company,sector,founded,share_price_gbp,pe,dividend_yield_pct,market_value_gbp_m,staff,followers_thousands
+NCL,Northstar Cloud,Technology,2003,28.75,23.0,1.0,9200,7000,264
+BFC,Bluefin Cyber,Technology,2007,57.09,45.0,0.5,13702,4060,513
+MGS,Marigold Systems,Technology,1998,29.86,20.0,1.1,6270,4620,761
+FAI,Flashpoint AI,Technology,2010,60.00,,0.0,12000,2660,7070
+GVH,Grove Health,Healthcare,1995,12.35,18.0,1.2,2223,9120,1258
+HLM,Helix Medical,Healthcare,2001,30.13,21.0,1.0,6930,10560,1507
+ORP,Oriel Pharma,Healthcare,1978,26.42,16.0,2.8,9248,16320,1756
+VGB,Vantage Bio,Healthcare,2004,18.00,,0.0,1800,420,288
+HHM,Hearth & Home,Consumer,1982,14.62,14.0,1.6,2558,10320,537
+QCK,QuickCart,Consumer,2011,11.73,110.0,0.0,2112,11520,5495
+FFF,Field & Fable Foods,Consumer,1969,15.71,17.0,2.6,7854,18480,1034
+THL,Threadline Apparel,Consumer,1999,4.80,12.0,0.0,768,7680,8981
+APR,Apex Rail,Industrials,1988,26.90,19.0,1.2,6052,7840,1531
+VTF,VoltForge,Industrials,2008,15.95,55.0,0.0,3988,4640,12460
+CSE,ClearSpan Engineering,Industrials,1985,25.80,18.0,1.2,5418,6880,312
+HBL,Harborline Logistics,Industrials,1992,4.67,10.0,2.2,1400,8960,561
+CDB,Cedar Bank,Financials,1954,12.48,9.0,2.4,5616,8320,810
+LNP,Lantern Payments,Financials,2006,24.38,25.0,0.9,6825,6240,1058
+CRM,Crown Mutual,Financials,1927,15.17,12.0,3.8,5310,9440,1307
+BSL,BridgeStone Lending,Financials,1997,3.00,6.0,3.7,600,4000,1555
